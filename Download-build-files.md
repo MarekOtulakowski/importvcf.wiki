@@ -1,5 +1,5 @@
 # Download builds
-[Builds ImportVCF](https://drive.google.com/folderview?id=0B2WJprZ5HBstM3MzZFZxaE9kM0U&usp=sharing#list)
+[Download links for Build ImportVCF](https://drive.google.com/folderview?id=0B2WJprZ5HBstM3MzZFZxaE9kM0U&usp=sharing#list)
 
 # About builds
 MSOutlookImportVCF_v1.0.0.0.zip  
