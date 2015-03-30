@@ -14,3 +14,8 @@ MSOutlookImportVCF_v1.1_beta.zip
 * log error this (path to vcf folder + log.txt)
 * info bellow summary copy label on mail window
 * NOT FULLY TESTED, THIS VERSION YET!
+
+MSOutlookImportVCF_v1.2.0.0.exe
+* sign assembly Open Source Certyficate
+* add some icons
+* fix small bugs
