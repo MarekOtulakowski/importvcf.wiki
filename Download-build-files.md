@@ -19,3 +19,6 @@ MSOutlookImportVCF_v1.2.0.0.exe
 * sign assembly Open Source Certyficate
 * add some icons
 * fix small bugs
+
+MSOutlookImportVCF_v1.3.0.0.exe
+* fix connect to running MS Outlook (not fully tested!)
